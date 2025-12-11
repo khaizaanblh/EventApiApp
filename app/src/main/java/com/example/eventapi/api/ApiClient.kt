@@ -5,7 +5,7 @@ import retrofit2.converter.gson.GsonConverterFactory
 
 object ApiClient {
 
-    private const val BASE_URL = "http://192.168.1.16/event-api/"
+    private const val BASE_URL = "http://10.0.2.2/event-api/"
 
     val api: ApiService by lazy {
         Retrofit.Builder()
